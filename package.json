@@ -1,0 +1,30 @@
+{
+  "name": "vai-5-min-rag-pipeline",
+  "version": "1.0.0",
+  "description": "Build a semantic movie search with vai and MongoDB Atlas. Companion repo for the tutorial.",
+  "keywords": [
+    "semantic-search",
+    "mongodb",
+    "atlas",
+    "vector-search",
+    "rag",
+    "voyage-ai",
+    "embeddings",
+    "vai"
+  ],
+  "author": "Michael Lynn <merlynn@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mrlynn/vai-5-min-rag-pipeline.git"
+  },
+  "scripts": {
+    "export": "node scripts/export-plots.js > movie-data/movies.jsonl",
+    "pipeline": "vai pipeline ./movie-data --create-index --text-field text",
+    "query": "vai query",
+    "playground": "vai playground"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
